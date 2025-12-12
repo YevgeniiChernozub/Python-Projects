@@ -5,17 +5,17 @@ Welcome to my Python portfolio projects that demonstrate my understanding of Pyt
 
 **These projects were created to practice:**
 
--Working with files (JSON, CSV)
-
--Basic algorithms and logic
-
--Error handling
-
--Using external APIs
-
--Organizing small Python programs
-
--Building console tools and utilities
+    -Working with files (JSON, CSV)
+    
+    -Basic algorithms and logic
+    
+    -Error handling
+    
+    -Using external APIs
+    
+    -Organizing small Python programs
+    
+    -Building console tools and utilities
 
 
 
